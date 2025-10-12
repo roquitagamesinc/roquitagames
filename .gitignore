@@ -1,0 +1,5 @@
+node_modules
+.vite
+dist
+npm_output.log
+.env
